@@ -13,6 +13,8 @@ Also another benefit is we can order the robot to go to a certaion place manualy
 Any other linking would be the same all in the interfaces directory
 the other directories are self explainatory
 
+شيء أخر لكل الاجزاء في نهاية المرحلة دي هنكون محددين الفيتشرز الاساسية و كل واحدة هتتنفذ ازاي بتولز ايه و هكذا
+
 # Part 1 (Navigation & Simulation - HW & SW )
 assigned pepole ( ... - Youssef Youniss )
 
@@ -31,7 +33,7 @@ Debugging :	rosbag2, tf2_tools, ros2 topic/node CLI
 
 عايزكم تاخدو فكرة عامة عن كل تول من دول, يبانو كتير بس مش كلهم تولز و فيهم حاجات متكررة و كده
 
-Required results : having an inital broad plan for how the navigatoin
+Required results : having an inital broad plan for how the navigatoin would go
 Next phase : Building the robot in a simulation and start working on the actual navigation
 
 # Part 2 (LLM)
